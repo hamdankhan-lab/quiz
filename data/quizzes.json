@@ -1,0 +1,138 @@
+[
+  {
+    "id": "fake-friend",
+    "title": "Fake Friend Test",
+    "slug": "fake-friend-test",
+    "description": "Are they really your bestie or just a snake in disguise? 🐍",
+    "image": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&auto=format&fit=crop",
+    "color": "#8b5cf6",
+    "questions": [
+      {
+        "id": 1,
+        "text": "When you share good news, how do they react?",
+        "options": [
+          {"text": "They celebrate more than you! 🎉", "score": 10},
+          {"text": "They say 'oh cool' and change topic", "score": 2},
+          {"text": "They mention how they did it better", "score": 0},
+          {"text": "They look visibly annoyed", "score": -5}
+        ]
+      },
+      {
+        "id": 2,
+        "text": "You forgot your wallet at a cafe. They...",
+        "options": [
+          {"text": "Pay without even thinking about it", "score": 10},
+          {"text": "Lend you money but remind you daily", "score": 5},
+          {"text": "Say 'that sucks' and finish their drink", "score": 0},
+          {"text": "Make you feel guilty for being forgetful", "score": -2}
+        ]
+      },
+      {
+        "id": 3,
+        "text": "Do they talk about other friends behind their backs to you?",
+        "options": [
+          {"text": "Never, they are loyal", "score": 10},
+          {"text": "Rarely, only when venting", "score": 5},
+          {"text": "Frequently, it's their hobby", "score": 0},
+          {"text": "Always, and they probably talk about you too", "score": -10}
+        ]
+      }
+    ],
+    "results": [
+      {"minScore": 25, "title": "BFF Goals! 💖", "message": "They would literally bury a body for you. This is a soul-tier friendship! Share this and tag them!"},
+      {"minScore": 10, "title": "Casual Buddy 🤝", "message": "A decent friend, but maybe don't trust them with your bank PIN just yet. Keep it casual!"},
+      {"minScore": -20, "title": "Snake Alert! 🐍", "message": "RUN. This person is a master of disguise. They're probably plotting to steal your snacks right now."}
+    ]
+  },
+  {
+    "id": "love-test",
+    "title": "Deep Love Test",
+    "slug": "love-test",
+    "description": "Is it true love or just a late-night craving for attention? ❤️",
+    "image": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=800&auto=format&fit=crop",
+    "color": "#ec4899",
+    "questions": [
+      {
+        "id": 1,
+        "text": "What's the first thing you do when you see a funny meme?",
+        "options": [
+          {"text": "Send it to them immediately", "score": 10},
+          {"text": "Save it for later", "score": 5},
+          {"text": "Laugh alone", "score": 0}
+        ]
+      },
+      {
+        "id": 2,
+        "text": "Would you give them the last slice of pizza?",
+        "options": [
+          {"text": "Yes, without hesitation", "score": 10},
+          {"text": "I'd split it", "score": 5},
+          {"text": "No, pizza is life", "score": 0}
+        ]
+      }
+    ],
+    "results": [
+      {"minScore": 15, "title": "Romeo & Juliet Vibes", "message": "You're head over heels! It's pure, it's deep, and it's probably costing you a lot in dates."},
+      {"minScore": 5, "title": "Just a Crush", "message": "The butterflies are there, but they're mostly just fluttering. Give it time!"},
+      {"minScore": 0, "title": "Cold Hearted", "message": "You love yourself more. And honestly? Respect."}
+    ]
+  },
+  {
+    "id": "iq-test",
+    "title": "Viral IQ Test",
+    "slug": "iq-test",
+    "description": "Are you a secret genius or is your brain just a screensaver? 🧠",
+    "image": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?w=800&auto=format&fit=crop",
+    "color": "#06b6d4",
+    "questions": [
+      {
+        "id": 1,
+        "text": "If a plane crashes on the border of USA and Canada, where do you bury the survivors?",
+        "options": [
+          {"text": "USA", "score": 0},
+          {"text": "Canada", "score": 0},
+          {"text": "You don't bury survivors!", "score": 20},
+          {"text": "Neutral ground", "score": 0}
+        ]
+      },
+      {
+        "id": 2,
+        "text": "What has keys but can't open locks?",
+        "options": [
+          {"text": "A Piano", "score": 10},
+          {"text": "A Map", "score": 0},
+          {"text": "A Computer", "score": 5}
+        ]
+      }
+    ],
+    "results": [
+      {"minScore": 25, "title": "Mega Mind", "message": "Einstein called, he wants his brain back. You're suspiciously smart."},
+      {"minScore": 10, "title": "Room Temperature IQ", "message": "You're doing great! Not a genius, but you can find the TV remote most of the time."},
+      {"minScore": 0, "title": "Potato Energy", "message": "Your brain is currently in low-power mode. Try coffee or a nap."}
+    ]
+  },
+  {
+    "id": "personality-snack",
+    "title": "What Snack Are You?",
+    "slug": "personality-snack",
+    "description": "Your personality based on your favorite late-night munchies. 🍟",
+    "image": "https://images.unsplash.com/photo-1599490659213-e2b9527bb087?w=800&auto=format&fit=crop",
+    "color": "#f59e0b",
+    "questions": [
+      {
+        "id": 1,
+        "text": "Your friend cancels plans at the last minute. You...",
+        "options": [
+          {"text": "Rejoice! Me-time!", "score": 10},
+          {"text": "Get a bit annoyed", "score": 5},
+          {"text": "Cry in the shower", "score": 0}
+        ]
+      }
+    ],
+    "results": [
+      {"minScore": 8, "title": "Spicy Nachos", "message": "You're bold, loud, and everyone wants a piece of you (but you might give them heartburn)."},
+      {"minScore": 4, "title": "Classic Glazed Donut", "message": "Sweet, reliable, and soft. Everyone likes you, but you're a bit basic."},
+      {"minScore": 0, "title": "Salted Pretzel", "message": "A bit twisted, slightly salty, but surprisingly sophisticated."}
+    ]
+  }
+]
